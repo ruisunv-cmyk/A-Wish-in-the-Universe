@@ -1,30 +1,31 @@
 # A Wish in the Universe
 
-An immersive birthday experience built with React, Three.js and React Three Fiber.
+An immersive birthday experience built with React, TypeScript, Three.js and React Three Fiber.
 
-## Development
-```bash
-npm install
-npm run dev
-```
+## Run locally
 
-## Build
-```bash
-npm run build
-```
+    npm install
+    npm run dev
 
-## Current prototype
-- Three-dimensional cake scene with candle flames and warm lighting
-- Procedural golden particle atmosphere
-- Three-stage experience flow
-- Microphone-based blow interaction with a tap fallback
-- Responsive dark, cinematic visual direction
+## Production build
 
-## Next milestones
-- Replace the final-scene placeholder with the supplied couple photograph
-- Implement GPU particle image disintegration and reconstruction
-- Improve candle extinguishing with a calibrated, sustained blow detector
-- Add a persistent background music player and sound controls
-- Add smoke-to-galaxy transition, post-processing and final visual polish
+    npm run build
+    npm run preview
 
-Private photos and audio should not be committed to a public repository. Use a private asset store or make the repository private before adding personal media.
+## Experience
+- Animated 3D cake, candle flames, warm lighting and ambient gold particles
+- Candle-blowing interaction using microphone input, with tap fallback
+- Candle extinguishing transition with rising procedural smoke particles
+- Local photo selection (processed in the browser; not uploaded)
+- GPU shader photo formation from a dispersed particle cloud
+- Mouse-proximity particle disintegration and automatic return to the image
+- Optional local background music upload with playback control
+- Editable birthday message and replay flow
+- Responsive cinematic layout
+- GitHub Actions deployment workflow for GitHub Pages
+
+## Personal media
+Photo and music files are selected locally in the browser. Do not commit personal media to this public repository. For a live deployment, provide photo/music at runtime or use a private asset service.
+
+## Deployment
+In GitHub, open Settings → Pages and select GitHub Actions as the build and deployment source. The workflow runs on pushes to main.
